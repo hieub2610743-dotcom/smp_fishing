@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  M",
+  " MA",
+  "M B"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:stick"
+  },
+  "A": {
+   "item": "minecraft:string"
+  },
+  "B": {
+   "item": "smp_fishing:starfish"
+  }
+ },
+ "result": {
+  "item": "smp_fishing:star_rod"
+ }
+}

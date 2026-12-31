@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:bonylip_barb"
+  },
+  {
+   "item": "smp_fishing:mackerel"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:fish_bait"
+ }
+}

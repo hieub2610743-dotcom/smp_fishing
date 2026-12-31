@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:fire_coral"
+  },
+  {
+   "item": "smp_fishing:piranha"
+  },
+  {
+   "item": "smp_fishing:piranha"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:crimson_bait"
+ }
+}

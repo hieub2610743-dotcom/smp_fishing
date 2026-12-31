@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:astral_rod"
+  },
+  {
+   "item": "smp_fishing:crimson_dragonfish"
+  },
+  {
+   "item": "smp_fishing:glacial_narwhal"
+  },
+  {
+   "item": "smp_fishing:thunderbolt_leviathan"
+  },
+  {
+   "item": "smp_fishing:golden_coral_king"
+  },
+  {
+   "item": "smp_fishing:abyssal_ancient_fish"
+  },
+  {
+   "item": "smp_fishing:immortal_jellyfish"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:ultimate_rod"
+ }
+}

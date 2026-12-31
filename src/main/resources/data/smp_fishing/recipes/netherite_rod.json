@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": {
+  "item": "minecraft:netherite_upgrade_smithing_template"
+ },
+ "base": {
+  "item": "smp_fishing:diamond_rod"
+ },
+ "addition": {
+  "item": "minecraft:netherite_ingot"
+ },
+ "result": {
+  "item": "smp_fishing:netherite_rod"
+ }
+}

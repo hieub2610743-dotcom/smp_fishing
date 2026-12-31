@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:blue_ringed_octopus"
+  },
+  {
+   "item": "smp_fishing:giant_squid"
+  },
+  {
+   "item": "smp_fishing:squid"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:mollusk_bait"
+ }
+}

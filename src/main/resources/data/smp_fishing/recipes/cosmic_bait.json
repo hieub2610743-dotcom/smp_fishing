@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:blue_ringed_octopus"
+  },
+  {
+   "item": "minecraft:diamond_block"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:cosmic_bait"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:clown_fish"
+  },
+  [
+   {
+    "item": "minecraft:tube_coral"
+   },
+   {
+    "item": "minecraft:brain_coral"
+   },
+   {
+    "item": "minecraft:bubble_coral"
+   },
+   {
+    "item": "minecraft:fire_coral"
+   },
+   {
+    "item": "minecraft:horn_coral"
+   }
+  ],
+  {
+   "item": "minecraft:gold_nugget"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:coral_bait"
+ }
+}

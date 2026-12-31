@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:frozen_cod"
+  },
+  {
+   "item": "minecraft:packed_ice"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:frost_bait"
+ }
+}

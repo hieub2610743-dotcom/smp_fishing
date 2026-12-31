@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:crocodile"
+  },
+  {
+   "item": "smp_fishing:frozen_cod"
+  },
+  {
+   "item": "smp_fishing:electric_eel"
+  },
+  {
+   "item": "smp_fishing:sawshark"
+  },
+  {
+   "item": "smp_fishing:blue_ringed_octopus"
+  },
+  {
+   "item": "smp_fishing:fire_coral"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:omni_bait"
+ }
+}

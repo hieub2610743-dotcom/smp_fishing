@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:octopus"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:octopus_bait"
+ }
+}

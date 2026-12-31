@@ -1,0 +1,11 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "smp_fishing:tiger_shrimp"
+  }
+ ],
+ "result": {
+  "item": "smp_fishing:shrimp_bait"
+ }
+}
